@@ -1,0 +1,122 @@
+.card {
+    background: white;
+    padding: 1rem;
+    border-radius: var(--radius-lg);
+    display: flex;
+    gap: 1rem;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 1rem;
+    position: relative;
+    transition: all 0.2s ease;
+}
+
+.card.completed {
+    background-color: var(--background-color);
+    opacity: 0.8;
+}
+
+.left {
+    padding-top: 0.25rem;
+}
+
+.checkbox {
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    border: 2px solid var(--border-color);
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.checkbox.checked {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.content {
+    flex: 1;
+}
+
+.title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+}
+
+.completed .title {
+    text-decoration: line-through;
+    color: var(--text-secondary);
+}
+
+.description {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.75rem;
+    line-height: 1.4;
+}
+
+.meta {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.priorityBadge {
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 0.25rem 0.6rem;
+    border-radius: 1rem;
+    letter-spacing: 0.05em;
+}
+
+.dueDate {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.menuBtn {
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    padding: 0.25rem;
+}
+
+.menu {
+    position: absolute;
+    top: 2.5rem;
+    right: 1rem;
+    background: white;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    min-width: 120px;
+    border: 1px solid var(--border-color);
+    z-index: 10;
+}
+
+.menuItem {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    background: none;
+    border: none;
+    font-size: 0.875rem;
+    color: var(--text-primary);
+    border-radius: var(--radius-md);
+    text-align: left;
+}
+
+.menuItem:hover {
+    background-color: var(--background-color);
+}
+
+.menuItem.delete {
+    color: var(--danger-color);
+}

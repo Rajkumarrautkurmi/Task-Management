@@ -1,0 +1,58 @@
+.list {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 5rem;
+    /* Space for FAB */
+}
+
+.emptyState {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 1rem;
+    text-align: center;
+    height: 60vh;
+}
+
+.illustration {
+    margin-bottom: 2rem;
+    width: 250px;
+    max-width: 80%;
+}
+
+.illustration img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.emptyTitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.emptyText {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    max-width: 300px;
+    margin-bottom: 2rem;
+    line-height: 1.5;
+}
+
+.emptyBtn {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 0.875rem 2rem;
+    border-radius: var(--radius-lg);
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background-color 0.2s;
+    box-shadow: var(--shadow-md);
+}
+
+.emptyBtn:hover {
+    background-color: var(--primary-hover);
+}

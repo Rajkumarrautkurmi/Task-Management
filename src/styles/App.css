@@ -1,0 +1,59 @@
+.app-layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--background-color);
+    padding-bottom: var(--nav-height);
+    /* Nav height */
+}
+
+.main-content-scroll {
+    flex: 1;
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+/* FAB */
+.fab {
+    position: fixed;
+    bottom: calc(var(--nav-height) + 1rem);
+    right: 1.5rem;
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-lg);
+    z-index: 90;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.fab:active {
+    transform: scale(0.95);
+}
+
+.fab:hover {
+    background-color: var(--primary-hover);
+}
+
+/* Remove old desktop container limits for mobile-first feel, but optional max-width on larger screens */
+@media (min-width: 600px) {
+    .app-layout {
+        max-width: 600px;
+        margin: 0 auto;
+        border-left: 1px solid var(--border-color);
+        border-right: 1px solid var(--border-color);
+    }
+
+    .fab {
+        /* Align FAB within the container context if needed, or keep fixed */
+        right: max(1.5rem, calc(50% - 300px + 1.5rem));
+    }
+
+    .fixed-nav-wrapper {
+        /* If we wanted to constrain nav width */
+    }
+}

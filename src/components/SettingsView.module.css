@@ -1,0 +1,109 @@
+.container {
+    padding: 1.5rem 1rem;
+    padding-bottom: 6rem;
+}
+
+.header {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--text-primary);
+}
+
+.section {
+    background: var(--surface-color);
+    border-radius: var(--radius-lg);
+    padding: 1rem;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 1.5rem;
+}
+
+.sectionTitle {
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.option,
+.linkOption {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--border-color);
+    width: 100%;
+    background: none;
+    border: none;
+    border-bottom: 1px solid var(--border-color);
+    cursor: pointer;
+    text-align: left;
+}
+
+.option:last-child,
+.linkOption:last-child {
+    border-bottom: none;
+}
+
+.optionInfo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.iconWrapper {
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Toggle Switch */
+.toggle {
+    width: 3rem;
+    height: 1.75rem;
+    background-color: #e2e8f0;
+    border-radius: 999px;
+    position: relative;
+    transition: background-color 0.2s;
+    border: none;
+    cursor: pointer;
+    padding: 2px;
+}
+
+.toggle.active {
+    background-color: var(--primary-color);
+}
+
+.thumb {
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: white;
+    border-radius: 50%;
+    transition: transform 0.2s;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.toggle.active .thumb {
+    transform: translateX(1.25rem);
+}
+
+.linkOption {
+    color: var(--text-primary);
+}
+
+.caret {
+    color: var(--text-secondary);
+}
+
+.footer {
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    margin-top: 2rem;
+}
